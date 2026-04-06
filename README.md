@@ -86,25 +86,26 @@ Data ➡️ MySQL ➡️ Data Cleaning & Preparation ➡️ EDA ➡️ Power BI 
 ### ✅ Page 1: Home  
 > Overview of the banking data with summary statistics and key visuals.  
 
-<img src="powerbi/page1_home.png" alt="Page 1 - Home" width="700"/>
+<img width="875" height="484" alt="image" src="https://github.com/user-attachments/assets/a7ac07ad-f1cb-4e12-b5a7-b7bb4c3348f7" />
+
 
 ---
 
 ### ✅ Page 2: Loan Analysis  
 > Insights into loan distribution, types, and customer segments.  
 
-<img src="powerbi/page2_loan_analysis.png" alt="Page 2 - Loan Analysis" width="700"/>
+<img width="865" height="489" alt="image" src="https://github.com/user-attachments/assets/d795ed5b-9813-4ba5-b6c1-5a7b7ed44b34" />
 
 ---
 
 ### ✅ Page 3: Deposit Analysis  
 > Breakdown of account balances, deposit types, and correlation patterns.  
 
-<img src="powerbi/page3_deposit_analysis.png" alt="Page 3 - Deposit Analysis" width="700"/>
+<img width="869" height="479" alt="image" src="https://github.com/user-attachments/assets/f466ba63-c3af-43ef-9834-17fc2020a322" />
 
 ---
 
 ### ✅ Page 4: Summary  
 > Final insights from EDA, including correlations and demographic trends.  
 
-<img src="powerbi/page4_summary.png" alt="Page 4 - Summary" width="700"/>
+<img width="871" height="484" alt="image" src="https://github.com/user-attachments/assets/5eed68f5-bfc2-4042-83cb-df68d78a87e6" />
